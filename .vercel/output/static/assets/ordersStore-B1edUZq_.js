@@ -1,0 +1,1 @@
+import{p as o,q as d}from"./index-DrO8V8bf.js";const i=o()(d(a=>({orders:[],add:s=>{const r=`o_${Date.now()}_${Math.random().toString(36).slice(2,7)}`;return a(t=>({orders:[...t.orders,{...s,id:r,timestamp:Date.now(),status:"En attente"}]})),r},setStatus:(s,r)=>a(t=>({orders:t.orders.map(e=>e.id===s?{...e,status:r}:e)}))}),{name:"sf_orders"}));export{i as u};
